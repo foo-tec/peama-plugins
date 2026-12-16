@@ -1,0 +1,21 @@
+[
+  {"id": "亻", "name": "亻（にんべん）", "text": "亻", "color": "#1F4E9C"},
+  {"id": "氵", "name": "氵（さんずい）", "text": "氵", "color": "#1F4E9C"},
+  {"id": "木", "name": "木（きへん）", "text": "木", "color": "#1F4E9C"},
+  {"id": "糸", "name": "糸（いとへん）", "text": "糸", "color": "#1F4E9C"},
+  {"id": "言", "name": "言（ごんべん）", "text": "言", "color": "#1F4E9C"},
+  {"id": "金", "name": "金（かねへん）", "text": "金", "color": "#1F4E9C"},
+  {"id": "日", "name": "日（にちへん）", "text": "日", "color": "#1F4E9C"},
+  {"id": "口", "name": "口（くちへん）", "text": "口", "color": "#1F4E9C"},
+  {"id": "女", "name": "女（おんなへん）", "text": "女", "color": "#1F4E9C"},
+  {"id": "土", "name": "土（つちへん）", "text": "土", "color": "#1F4E9C"},
+  {"id": "扌", "name": "扌（てへん）", "text": "扌", "color": "#1F4E9C"},
+  {"id": "火", "name": "火（ひへん）", "text": "火", "color": "#1F4E9C"},
+  {"id": "禾", "name": "禾（のぎへん）", "text": "禾", "color": "#1F4E9C"},
+  {"id": "礻", "name": "礻（しめすへん）", "text": "礻", "color": "#1F4E9C"},
+  {"id": "飠", "name": "飠（しょくへん）", "text": "飠", "color": "#1F4E9C"},
+  {"id": "王", "name": "王（おうへん）", "text": "王", "color": "#1F4E9C"},
+  {"id": "阝", "name": "阝（こざとへん）", "text": "阝", "color": "#1F4E9C"},
+  {"id": "豆", "name": "豆（まめへん）", "text": "豆", "color": "#1F4E9C"},
+  {"id": "貝", "name": "貝（かいへん）", "text": "貝", "color": "#1F4E9C"}
+]

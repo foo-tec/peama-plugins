@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "elements",
+  "name": "元素記号",
+  "version": "1.1.0",
+  "minAppVersion": "1.1.0",
+  "notice": "元素記号と元素の名前を結ぶと、原子番号とひとことが出ます",
+  "author": "foo-tec.com",
+  "contact": "https://x.com/tools_awake",
+  "summary": "元素記号 55 と元素の名前 55。記号と名前を結ぶ関係値ペア（55 組）。牌は画像を使わず文字で描きます"
+}

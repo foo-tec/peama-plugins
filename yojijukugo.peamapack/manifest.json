@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "yojijukugo",
+  "name": "四字熟語",
+  "version": "1.0.0",
+  "notice": "四字熟語の前の 2 字と後の 2 字を結ぶと、読みと意味が出ます",
+  "author": "foo-tec.com",
+  "contact": "https://x.com/tools_awake",
+  "summary": "四字熟語 50 語の前の 2 字と後の 2 字。組み合わせて四字熟語を作る関係値ペア（50 組）。牌は画像を使わず文字で描きます"
+}

@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "formulas",
+  "name": "化学式",
+  "version": "1.2.0",
+  "minAppVersion": "1.1.0",
+  "notice": "化学式と物質の名前を結ぶと、その物質のひとことが出ます",
+  "author": "foo-tec.com",
+  "contact": "https://x.com/tools_awake",
+  "summary": "化学式 38 と物質の名前 38。化学式と名前を結ぶ関係値ペア（38 組）。中学理科と化学基礎。牌は画像を使わず文字で描きます"
+}

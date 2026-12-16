@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "kanji",
+  "name": "漢字の偏と旁（小学校）",
+  "version": "1.0.0",
+  "notice": "偏と旁を組み合わせると、小学校で習う漢字になります",
+  "author": "foo-tec.com",
+  "contact": "https://x.com/tools_awake",
+  "summary": "偏 19 種と旁 44 種。組み合わせて小学校の漢字 50 字を作る関係値ペア。牌は画像を使わず文字で描きます"
+}

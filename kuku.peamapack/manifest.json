@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "kuku",
+  "name": "九九（かけ算）",
+  "version": "1.0.0",
+  "notice": "式と答えを結ぶと、九九の唱え方が出ます",
+  "author": "foo-tec.com",
+  "contact": "https://x.com/tools_awake",
+  "summary": "九九の式 81 と答え 36。式と答えを結ぶ関係値ペア（81 組）。牌は画像を使わず文字で描きます"
+}

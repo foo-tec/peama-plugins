@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "layouts",
+  "name": "配置のサンプル",
+  "version": "1.0.0",
+  "notice": "Peama の配置のプラグインの見本です",
+  "author": "foo-tec.com",
+  "contact": "https://x.com/tools_awake",
+  "summary": "麻雀ソリティアの配置 4 種（8〜82 枚）。配置のプラグインの見本",
+  "layouts": [
+    { "id": "bridge", "name": "橋", "tiles": [[0, 0, 0], [2, 0, 0], [4, 0, 0], [0, 2, 0], [2, 2, 0], [4, 2, 0], [1, 1, 1], [3, 1, 1]] }
+  ]
+}

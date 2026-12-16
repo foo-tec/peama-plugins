@@ -1,6 +1,17 @@
 # peama-plugins
 
-麻雀牌のパズルのアプリ「Peama」のプラグイン（`*.peamapack`）。foo-tec.com のプラグインのページ（<https://foo-tec.com/peama/plugins.html>）で紹介しているものの zip を、ここの Releases で配っている。
+麻雀牌のパズルのアプリ「Peama」のプラグイン（`*.peamapack`）。foo-tec.com が作って配っているものの正本で、直下の `{ID}.peamapack` が各プラグインの最新の版。zip はここの Releases で配っている。紹介はプラグインのページ（<https://foo-tec.com/peama/plugins.html>）、作り方は <https://foo-tec.com/peama/plugin-guide.html>。
+
+| フォルダ | プラグイン |
+|---|---|
+| `animals.peamapack` | どうぶつ（サンプル。アイコンの画像を使う見本） |
+| `kanji.peamapack` | 漢字の偏と旁（小学校。文字の牌の見本） |
+| `kuku.peamapack` | 九九（かけ算） |
+| `elements.peamapack` | 元素記号 |
+| `units.peamapack` | 物理の単位 |
+| `formulas.peamapack` | 化学式（行の配列・ファイルごとの既定値の見本） |
+| `yojijukugo.peamapack` | 四字熟語 |
+| `layouts.peamapack` | 麻雀ソリティアの配置のサンプル |
 
 ## 取り込み方
 
@@ -19,16 +30,42 @@
 | 四字熟語 | 1.0.0 | `https://github.com/foo-tec/peama-plugins/releases/download/yojijukugo-v1.0.0/yojijukugo-1.0.0.zip` |
 | 配置のサンプル | 1.0.0 | `https://github.com/foo-tec/peama-plugins/releases/download/layouts-v1.0.0/layouts-1.0.0.zip` |
 
-zip は Releases に置いている（タグ `{プラグインの ID}-v{版}`、ファイル名 `{プラグインの ID}-{版}.zip`）。1 つのリポジトリに複数のプラグインがあるので、`releases/latest/download/…` の形の URL は使えない。版を指定した上の URL を使う。
+zip は Releases に置いている（タグ `{ID}-v{版}`、ファイル名 `{ID}-{版}.zip`、中のフォルダ名 `{ID}.peamapack`）。1 つのリポジトリに複数のプラグインがあるので、`releases/latest/download/…` の形の URL は使えない。版を指定した上の URL を使う。
 
-zip を落として展開し、できた `{ID}.peamapack` フォルダをアプリの「ファイルから追加…」で選んでもよい。
+zip を落として展開し、できた `{ID}.peamapack` フォルダをアプリの「ファイルから追加…」で選んでもよい。このリポジトリのフォルダをそのまま選んでもよい。
+
+前の版（元素記号 1.0.0・化学式 1.0.0）は、アプリの 1.0.0 向けに Releases に残している（中身はこのリポジトリに置いていない）。
 
 ## 配るときの手順
 
-1. プラグインの正本は foo-tec.com リポジトリの `docs/peama/plugins/{ID}-{版}/`（アプリの「サイトから追加…」が使う展開済みのフォルダ。目録は同じ場所の `index.json`）。そこで新しい版を作る
-2. zip を作る（中のフォルダ名は `{ID}.peamapack`）: `mkdir -p tmp/{ID}.peamapack && cp -R {ID}-{版}/ tmp/{ID}.peamapack/ && ditto -c -k --norsrc --keepParent tmp/{ID}.peamapack {ID}-{版}.zip`
-3. Release を作って zip を付ける: `gh release create {ID}-v{版} {ID}-{版}.zip --repo foo-tec/peama-plugins --title "{名前} {版}"`
-4. この README の表と、foo-tec.com の `docs/peama/plugins.html` のリンクを新しい版に直す
+Peama の側の手順（テスト・サイトの目録・公開の順）は、Peama のリポジトリの GDR-APP-021 と仕様書の §8。ここでは、このリポジトリで行うことだけを書く。
+
+1. `{ID}.peamapack/manifest.json` の `version` を上げ、この README の URL の表も新しい版に直してコミットする
+2. （Peama でテストを通し、サイトの目録を作ってから）push する
+3. push したコミットから zip を作る（作業ツリーから作らない。隠しファイルを入れない）:
+
+   ```sh
+   rm -rf tmp && mkdir -p tmp
+   git archive {コミット} {ID}.peamapack | tar -x -C tmp
+   ditto -c -k --norsrc --keepParent tmp/{ID}.peamapack tmp/{ID}-{版}.zip
+   ```
+
+4. そのコミットにタグを付けて Release を作る:
+
+   ```sh
+   gh release create {ID}-v{版} tmp/{ID}-{版}.zip --repo foo-tec/peama-plugins --target {コミット} --title "{名前} {版}" --notes-file {説明のファイル}
+   ```
+
+### Release の説明の書き方
+
+次の順に書く（既存の Release と同じ形）。
+
+1. `manifest.json` の `summary`
+2. `minAppVersion` があれば「Peama {minAppVersion} 以降が必要（それより前のアプリでは {ID}-v{前の版} を使う）」
+3. 「アプリの「牌」→「GitHub の URL から追加…」に次の URL を入れる:」と、版を指定した URL
+4. 「ファイルから入れるときは、zip を展開してできた `{ID}.peamapack` フォルダを、アプリの「牌」→「ファイルから追加…」で選ぶ。」
+5. 「プラグインの紹介: https://foo-tec.com/peama/plugins.html#{ID}」
+6. 「ライセンス: Apache License 2.0（https://github.com/foo-tec/peama-plugins/blob/main/LICENSE）」
 
 ## ライセンス
 
