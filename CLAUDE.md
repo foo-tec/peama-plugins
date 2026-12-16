@@ -1,6 +1,6 @@
 # peama-plugins（foo-tec）
 
-麻雀牌のパズルのアプリ「Peama」のプラグイン（`*.peamapack`）の正本。foo-tec.com が配るもの。Peama のリポジトリからは `submodules/foo-tec` に submodule として入っている。配り方の決定は Peama の GDR-APP-021。手順は [README.md](README.md)。
+麻雀牌のパズルのアプリ「Peama」のプラグイン（`*.peamapack`）の正本。foo-tec.com が配るもの。Peama のリポジトリからは `submodules/foo-tec/peama-plugins` に submodule として入っている。配り方の決定は Peama の GDR-APP-021。手順は [README.md](README.md)。
 
 ## Git 運用ルール
 
