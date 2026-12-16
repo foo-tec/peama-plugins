@@ -25,9 +25,10 @@ zip を落として展開し、できた `{ID}.peamapack` フォルダをアプ�
 
 ## 配るときの手順
 
-1. zip の正本は foo-tec.com リポジトリの `docs/peama/plugins/{ID}-{版}.zip`（目録は同じ場所の `index.json`）。そこで新しい版を作る
-2. Release を作って zip を付ける: `gh release create {ID}-v{版} {ID}-{版}.zip --repo foo-tec/peama-plugins --title "{名前} {版}"`
-3. この README の表と、foo-tec.com の `docs/peama/plugins.html` のリンクを新しい版に直す
+1. プラグインの正本は foo-tec.com リポジトリの `docs/peama/plugins/{ID}-{版}/`（アプリの「サイトから追加…」が使う展開済みのフォルダ。目録は同じ場所の `index.json`）。そこで新しい版を作る
+2. zip を作る（中のフォルダ名は `{ID}.peamapack`）: `mkdir -p tmp/{ID}.peamapack && cp -R {ID}-{版}/ tmp/{ID}.peamapack/ && ditto -c -k --norsrc --keepParent tmp/{ID}.peamapack {ID}-{版}.zip`
+3. Release を作って zip を付ける: `gh release create {ID}-v{版} {ID}-{版}.zip --repo foo-tec/peama-plugins --title "{名前} {版}"`
+4. この README の表と、foo-tec.com の `docs/peama/plugins.html` のリンクを新しい版に直す
 
 ## ライセンス
 
