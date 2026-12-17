@@ -4,7 +4,6 @@
 
 | フォルダ | プラグイン |
 |---|---|
-| `animals.peamapack` | どうぶつ（サンプル。アイコンの画像を使う見本） |
 | `kanji.peamapack` | 漢字の偏と旁（小学校。文字の牌の見本） |
 | `kuku.peamapack` | 九九（かけ算） |
 | `elements.peamapack` | 元素記号 |
@@ -19,7 +18,6 @@
 
 | プラグイン | 版 | URL |
 |---|---|---|
-| どうぶつ（サンプル） | 1.0.0 | `https://github.com/foo-tec/peama-plugins/releases/download/animals-v1.0.0/animals-1.0.0.zip` |
 | 漢字の偏と旁（小学校） | 1.0.0 | `https://github.com/foo-tec/peama-plugins/releases/download/kanji-v1.0.0/kanji-1.0.0.zip` |
 | 九九（かけ算） | 1.0.0 | `https://github.com/foo-tec/peama-plugins/releases/download/kuku-v1.0.0/kuku-1.0.0.zip` |
 | 元素記号 | 1.1.0（アプリの 1.1.0 から） | `https://github.com/foo-tec/peama-plugins/releases/download/elements-v1.1.0/elements-1.1.0.zip` |
