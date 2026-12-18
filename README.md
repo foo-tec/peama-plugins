@@ -14,6 +14,7 @@
 | `uohen.peamapack` | 魚へんの漢字 |
 | `hyakunin-isshu.peamapack` | 百人一首（行の配列の見本） |
 | `greek.peamapack` | ギリシャ文字 |
+| `relatives.peamapack` | 英語の関係詞 |
 | `layouts.peamapack` | 麻雀ソリティアの配置のサンプル |
 
 ## 取り込み方

@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "relatives",
+  "name": "関係詞",
+  "version": "1.0.0",
+  "minAppVersion": "1.1.0",
+  "notice": "関係詞とその用法を結ぶと、例文と訳が出ます",
+  "author": "foo-tec.com",
+  "contact": "https://x.com/tools_awake",
+  "summary": "英語の関係詞 25（関係代名詞・関係副詞・複合関係詞・前置詞＋関係代名詞など）と用法 25。関係詞と用法を結ぶ関係値ペア（34 組。that のように別の答えでも正しい組も含む）。牌は画像を使わず文字で描きます"
+}

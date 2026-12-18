@@ -1,0 +1,30 @@
+{
+  "defaults": {"color": "#1F4E9C", "font": "gothic"},
+  "characters": [
+    {"id": "who", "text": ["who"]},
+    {"id": "whom", "text": ["whom"]},
+    {"id": "whose", "text": ["whose"]},
+    {"id": "which", "text": ["which"]},
+    {"id": "that", "text": ["that"]},
+    {"id": "what", "text": ["what"]},
+    {"id": "as", "text": ["as"]},
+    {"id": "than", "text": ["than"]},
+    {"id": "but", "text": ["but"]},
+    {"id": "where", "text": ["where"]},
+    {"id": "when", "text": ["when"]},
+    {"id": "why", "text": ["why"]},
+    {"id": "how", "text": ["how"]},
+    {"id": "whereby", "text": ["where", "by"]},
+    {"id": "wherein", "text": ["where", "in"]},
+    {"id": "whereupon", "text": ["where", "upon"]},
+    {"id": "whoever", "text": ["who", "ever"]},
+    {"id": "whomever", "text": ["whom", "ever"]},
+    {"id": "whatever", "text": ["what", "ever"]},
+    {"id": "whichever", "text": ["which", "ever"]},
+    {"id": "whenever", "text": ["when", "ever"]},
+    {"id": "wherever", "text": ["where", "ever"]},
+    {"id": "however", "text": ["how", "ever"]},
+    {"id": "in which", "text": ["in", "which"]},
+    {"id": "with whom", "text": ["with", "whom"]}
+  ]
+}
