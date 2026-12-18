@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "hyakunin-isshu",
+  "name": "百人一首",
+  "version": "1.0.0",
+  "minAppVersion": "1.1.0",
+  "notice": "上の句の初めと下の句の初めを結ぶと、作者と歌が出ます",
+  "author": "foo-tec.com",
+  "contact": "https://x.com/tools_awake",
+  "summary": "小倉百人一首 100 首の初句と第四句（下の句の初め）。結ぶと作者と歌が出る関係値ペア（100 組）。初句が同じ歌は決まり字まで描きます。牌は画像を使わず文字で描きます"
+}

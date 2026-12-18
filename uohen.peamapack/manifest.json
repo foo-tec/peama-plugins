@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "uohen",
+  "name": "魚へんの漢字",
+  "version": "1.0.0",
+  "notice": "魚へんの漢字と読みを結ぶと、その魚のひとことが出ます",
+  "author": "foo-tec.com",
+  "contact": "https://x.com/tools_awake",
+  "summary": "魚へんの漢字 36 と読み 36。漢字と読みを結ぶ関係値ペア（36 組）。すし屋の湯のみでおなじみの字。牌は画像を使わず文字で描きます"
+}
