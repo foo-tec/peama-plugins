@@ -30,6 +30,8 @@
 | 化学式 | 1.2.0（アプリの 1.1.0 から） | `https://github.com/foo-tec/peama-plugins/releases/download/formulas-v1.2.0/formulas-1.2.0.zip` |
 | 化学式（前の版） | 1.0.0 | `https://github.com/foo-tec/peama-plugins/releases/download/formulas-v1.0.0/formulas-1.0.0.zip` |
 | 四字熟語 | 1.0.0 | `https://github.com/foo-tec/peama-plugins/releases/download/yojijukugo-v1.0.0/yojijukugo-1.0.0.zip` |
+| 魚へんの漢字 | 1.0.0 | `https://github.com/foo-tec/peama-plugins/releases/download/uohen-v1.0.0/uohen-1.0.0.zip` |
+| 百人一首 | 1.0.0（アプリの 1.1.0 から） | `https://github.com/foo-tec/peama-plugins/releases/download/hyakunin-isshu-v1.0.0/hyakunin-isshu-1.0.0.zip` |
 | 配置のサンプル | 1.0.0 | `https://github.com/foo-tec/peama-plugins/releases/download/layouts-v1.0.0/layouts-1.0.0.zip` |
 
 zip は Releases に置いている（タグ `{ID}-v{版}`、ファイル名 `{ID}-{版}.zip`、中のフォルダ名 `{ID}.peamapack`）。1 つのリポジトリに複数のプラグインがあるので、`releases/latest/download/…` の形の URL は使えない。版を指定した上の URL を使う。
