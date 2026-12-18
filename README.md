@@ -13,6 +13,7 @@
 | `yojijukugo.peamapack` | 四字熟語 |
 | `uohen.peamapack` | 魚へんの漢字 |
 | `hyakunin-isshu.peamapack` | 百人一首（行の配列の見本） |
+| `greek.peamapack` | ギリシャ文字 |
 | `layouts.peamapack` | 麻雀ソリティアの配置のサンプル |
 
 ## 取り込み方

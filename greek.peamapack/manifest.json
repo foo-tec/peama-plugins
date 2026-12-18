@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "greek",
+  "name": "ギリシャ文字",
+  "version": "1.0.0",
+  "minAppVersion": "1.1.0",
+  "notice": "ギリシャ文字と読みを結ぶと、主な使い道が出ます",
+  "author": "foo-tec.com",
+  "contact": "https://x.com/tools_awake",
+  "summary": "ギリシャ文字の小文字 24 と、形がラテン文字と違う大文字 10。字と読みを結ぶ関係値ペア（34 組）。大文字は「大文字」と書いた読みの牌と結びます。牌は画像を使わず文字で描きます"
+}
